@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-pptx
+openai
+anthropic  
+google-generativeai
+python-multipart
+pydantic
+python-dotenv
